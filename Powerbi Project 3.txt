@@ -1,0 +1,52 @@
+----- Project 3 Dax Demo
+
+
+1. Calcuted Column 
+
+- Profit
+
+- Return Flag 
+
+- Customer Full Name 
+
+
+2. Create Measure 
+
+- Total Sales 
+
+- Total Cost
+
+- Total Profit
+
+- Return Rate 
+
+- Avarage Sale Par Transations 
+
+
+3. Filter Context & Behavior :
+
+- Use Matrix 
+
+- All Function
+- Filter Function
+- Calculate Function 
+
+
+4. Dax Operators And Funtions :
+
+
+- Basic Math
+
+- Countx
+
+- if,and,or,switch
+
+- Concatenate For Text
+
+- Year,Month,EoMonth For Date
+
+5. Quick Measure 
+
+- Calculate Year Sale Growth
+
+- Find Difference Previous Month Sales 
